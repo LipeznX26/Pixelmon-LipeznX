@@ -1,0 +1,2 @@
+# Pixelmon-LipeznX
+Pixelmon server
